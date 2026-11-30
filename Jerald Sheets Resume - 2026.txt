@@ -7,14 +7,14 @@ Website: https://questy.org
 
 WORK EXPERIENCE
 
-SpaceXai
+SpaceX
 Dec. 2025 - Present
 Sr. Linux Systems Engineer - IT Systems
 Remote
 * Manage systems with Puppet Enterprise and the OpenVox Project (VoxPupuli's
 open-source continuation of Puppet Community); write code, tests, and CI/CD
-deployment mechanisms and architect automation for worldwide SpaceXai infrastructure.
-* Build and maintain complex applications on Linux systems, for SpaceXai working groups.
+deployment mechanisms and architect automation for worldwide SpaceX infrastructure.
+* Build and maintain complex applications on Linux systems, for SpaceX working groups.
 * Develop and maintain Standard Operating Procedures, compliance, and audit.
 
 Oak Ridge National Laboratory

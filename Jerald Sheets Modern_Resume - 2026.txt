@@ -7,7 +7,7 @@ linkedin.com/in/JeraldSheets  |  github.com/cvquesty  |  questy.org
 LINUX  ·  PLATFORM  ·  AUTOMATION
 
 PROFESSIONAL SUMMARY
-Staff-level Linux platform and configuration-management architect with 20+ years operating enterprise fleets. Specialist in Puppet Enterprise and OpenVox — the VoxPupuli community's open-source continuation of Puppet Community — including r10k, Hiera, roles and profiles, and CI. Proven at SpaceXai, Oak Ridge National Laboratory (ORNL) and U.S. Government PE, PayPal security automation, and Puppet Labs partner consulting. Author, reviewer, trainer, and VoxPupuli / OpenVox contributor.
+Staff-level Linux platform and configuration-management architect with 20+ years operating enterprise fleets. Specialist in Puppet Enterprise and OpenVox — the VoxPupuli community's open-source continuation of Puppet Community — including r10k, Hiera, roles and profiles, and CI. Proven at SpaceX, Oak Ridge National Laboratory (ORNL) and U.S. Government PE, PayPal security automation, and Puppet Labs partner consulting. Author, reviewer, trainer, and VoxPupuli / OpenVox contributor.
 
 CORE COMPETENCIES
 Configuration Mgmt     Puppet Enterprise · OpenVox (VoxPupuli; successor to Puppet Community) · Hiera · r10k / Code Manager · Roles & Profiles
@@ -19,8 +19,8 @@ Leadership & Security  Team lead · SME consulting · training · SOPs · audit 
 
 PROFESSIONAL EXPERIENCE
 
-SpaceXai — Sr. Linux Systems Engineer, IT Systems · Remote · Dec 2025 – Present
-- Architect Puppet Enterprise automation for worldwide SpaceXai infrastructure: modules, tests, and CI/CD. Pair PE with OpenVox — VoxPupuli's continuation of Puppet Community — for fleet practice, SOPs, compliance, and audit.
+SpaceX — Sr. Linux Systems Engineer, IT Systems · Remote · Dec 2025 – Present
+- Architect Puppet Enterprise automation for worldwide SpaceX infrastructure: modules, tests, and CI/CD. Pair PE with OpenVox — VoxPupuli's continuation of Puppet Community — for fleet practice, SOPs, compliance, and audit.
 - Design and maintain OpenVox GUI — open-source operator platform for OpenVox/Puppet Community fleets (dashboard, hierarchical ENC, Bolt, r10k, CA, PQL) — and contribute it back to the VoxPupuli / OpenVox ecosystem.
 - Design and support Linux-based applications and systems for engineering working groups; own SOPs, compliance, and audit readiness; mentor engineers.
 
